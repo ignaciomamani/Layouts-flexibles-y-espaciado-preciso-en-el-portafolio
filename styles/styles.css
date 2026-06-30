@@ -1,0 +1,213 @@
+/* =========================
+   GOOGLE FONTS
+========================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+/* =========================
+   VARIABLES DE COLOR
+========================= */
+
+:root {
+    --color-primario: #6d28d9;
+    --color-secundario: #1e1b4b;
+    --color-acento: #f97316;
+    --color-fondo: #0f172a;
+    --color-card: #1e293b;
+    --color-texto: #f8fafc;
+}
+
+/* =========================
+   RESET GLOBAL
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* =========================
+   ESTILOS GENERALES
+========================= */
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--color-fondo);
+    color: var(--color-texto);
+    line-height: 1.6;
+}
+
+/* =========================
+   HEADER
+========================= */
+
+.header {
+    background: linear-gradient(
+        90deg,
+        var(--color-secundario),
+        var(--color-primario)
+    );
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    padding: 30px;
+}
+
+.titulo-principal {
+    font-size: 3rem;
+    font-weight: 700;
+    color: white;
+}
+
+.header p {
+    color: #e2e8f0;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+
+nav {
+    background-color: #111827;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 15px 30px;
+}
+
+.nav-list {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+
+    list-style: none;
+}
+
+.nav-link {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.nav-link:hover {
+    color: var(--color-acento);
+}
+
+/* =========================
+   MAIN
+========================= */
+
+.main-content {
+    max-width: 1200px;
+
+    margin: 0 auto;
+    padding: 30px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.subtitulo {
+    color: var(--color-acento);
+    font-size: 2rem;
+    font-weight: 600;
+}
+
+.parrafo {
+    font-size: 1rem;
+}
+
+/* =========================
+   SECCIONES
+========================= */
+
+section {
+    background-color: var(--color-card);
+
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+
+    padding: 20px;
+    margin-bottom: 20px;
+
+    border-radius: 12px;
+
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+}
+
+/* =========================
+   ARTÍCULOS
+========================= */
+
+article {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+/* =========================
+   FIGURAS E IMÁGENES
+========================= */
+
+figure {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+img {
+    width: 100%;
+    max-width: 700px;
+
+    border-radius: 12px;
+}
+
+figcaption {
+    text-align: center;
+    color: #cbd5e1;
+}
+
+/* =========================
+   LISTAS
+========================= */
+
+section ul {
+    padding-left: 20px;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+.footer {
+    background-color: #111827;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+
+    color: white;
+    text-align: center;
+
+    padding: 20px;
+}
+
+.footer a {
+    color: var(--color-acento);
+    text-decoration: none;
+}
+
+.footer a:hover {
+    text-decoration: underline;
+}
